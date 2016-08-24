@@ -1,15 +1,13 @@
 This is android_kernel_htc_msm8960 for HTL22
 
-Working
+うごくの
 smartmax
 logo2menu
-fastcharge
 
-Unknown
-NFC
-
+知らん
+NFC（とりあえず動くけど何かおかしい気がする）
+fastcharge（わからん）
 NotWorikng
 dt2w
 s2w
-alucard
-
+alucard（revert済み）
